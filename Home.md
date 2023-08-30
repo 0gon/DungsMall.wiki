@@ -35,11 +35,11 @@
 # 장바구니
 ### 장바구니
 #### /cart.do
-![image](https://github.com/0gon/DungsMall/assets/130747714/8b879bd5-b46a-4733-a4bc-5e58734c5b3c)
+![image](https://github.com/0gon/DungsMall/assets/130747714/b96b8308-be47-4a91-86d0-ed27949b0352)
 
 ### 주문
 #### /order.do
-![image](https://github.com/0gon/DungsMall/assets/130747714/1695940f-9cfc-49ee-9073-9ea2f2c8c53c)
+![image](https://github.com/0gon/DungsMall/assets/130747714/ff5ee7d2-c521-462c-a93a-d58cf11290f5)
 
 ### 결제
 #### /payment.do
